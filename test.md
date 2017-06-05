@@ -1,1 +1,0 @@
-[[images/facebook_auth.png]]
