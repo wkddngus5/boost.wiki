@@ -1,1 +1,1 @@
-![facebook_auth](https://github.com/wkddngus5/boost.wiki.git/images/facebook_auth.png)
+![facebook_auth](https://github.com/wkddngus5/boost.wiki/images/facebook_auth.png)
