@@ -7,4 +7,4 @@
 [[images/github_auth.png]]
 
 ## Naver(fail)
-[[images/naver_auth.png]]
+[[images/naver_auth_fail.png]]
