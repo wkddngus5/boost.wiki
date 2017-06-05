@@ -1,1 +1,1 @@
-![facebook_auth](/images/facebook_auth.png)
+[[images/facebook_auth.png]]
