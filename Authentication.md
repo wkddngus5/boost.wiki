@@ -2,16 +2,17 @@
 
 ## Local
 ### Sign_up
-[[images/sign_up.png]]
+[[images/post_user.png]]
 
-### Sign_in
+### Sign_in_By_Email
+[[images/post_auth_local.png]]
 
 
 ## Facebook 
-[[images/facebook_auth.png]]
+[[images/get_auth/facebook_deserialize.png]]
 
 ## Github
-[[images/github_auth.png]]
+[[images/get_auth/github_auth_deserialize.png]]
 
 ## Naver(fail)
 [[images/naver_auth_fail.png]]
