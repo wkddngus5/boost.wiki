@@ -19,5 +19,5 @@
 |POST|/image|{iamge_title, image_data, image_desc}|[[https://rest.codes/flat/full/201.svg]]|[image]
 |GET|/image/:image_name||[[https://rest.codes/flat/full/200.svg]]|image_file|
 |DELETE|/image/:image_id||[[https://rest.codes/flat/full/200.svg]]|{deleted_image}|
-|PUT|/image/:image_id||[[https://rest.codes/flat/full/200.svg]]|{updated_image}|
+|PUT|/image/:image_id||[[https://rest.codes/flat/full/201.svg]]|{updated_image}|
 
