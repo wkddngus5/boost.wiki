@@ -9,7 +9,7 @@
 
 
 ## Facebook 
-[[images/get_auth/facebook_deserialize.png]]
+[[images/get_auth/facebook_deserialize]]
 
 ## Github
 [[images/get_auth/github_auth_deserialize.png]]
