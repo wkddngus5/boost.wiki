@@ -1,7 +1,7 @@
 # API 설계
 
 |method|api|body parameters|status code|response data|
-|---|---|---|---|
+|---|---|---|---|---|
 |GET|/||200|[images]|
 |GET|/login||200|"login plz"|
 |GET|/logout||301|redirect('/')|
