@@ -5,7 +5,7 @@
 [[images/post_user.png]]
 
 ### Sign_in_By_Email
-[[images/post_auth_local.png]]
+[[images/post_auth/local.png]]
 
 
 ## Facebook 
