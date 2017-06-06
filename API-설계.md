@@ -9,7 +9,7 @@
 |POST|/auth/local|{email, password}|301|redirect('/')|
 |GET|/auth/facebook||301|redirect('/')|
 |GET|/auth/github||301|redirect('/')|
-|GET|/image|200|[images]
+|GET|/image||200|[images]
 |POST|/image|{iamge_title, image_data, image_desc}|201|[image]
 |GET|/image/:image_name||200|image_file|
 |DELETE|/image/:image_id||200|{deleted_image}|
