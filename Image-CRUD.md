@@ -1,5 +1,4 @@
 # Image CRUD
-[[HTTP_STATUS_OK]]
 
 ## GET /image
 [[images/get_image.png]]
