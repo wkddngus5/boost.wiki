@@ -7,8 +7,11 @@
 |GET|/logout||301|redirect('/')|
 |POST|/user|{email, password, nickname}|201|{_id, email, password, nickname}|
 |POST|/auth/local|{email, password}|301|redirect('/')|
+||||301|redirect('/login|
 |GET|/auth/facebook||301|redirect('/')|
+||||301|redirect('/login|
 |GET|/auth/github||301|redirect('/')|
+||||301|redirect('/login|
 |GET|/image||200|[images]
 |POST|/image|{iamge_title, image_data, image_desc}|201|[image]
 |GET|/image/:image_name||200|image_file|
