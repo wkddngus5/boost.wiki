@@ -1,4 +1,5 @@
 # API 설계
+https://rest.codes/flat/full/200.svg
 
 |method|api|body parameters|status code|response data|
 |---|---|---|---|---|
