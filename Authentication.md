@@ -9,11 +9,14 @@
 
 
 ## Facebook 
-[[images/get_auth_facebook_deserialize.png]]
+[[images/get_auth_facebook_back.png]]
 
 ## Github
-[[images/get_auth_github_deserialize.png]]
+[[images/get_auth_github_back.png]]
 
-## Naver(fail)
-[[images/naver_auth_fail.png]]
+## Naver
+[[images/get_auth_naver_back.png]]
+
+## Kakao
+[[images/get_auth__kakao_back.png]]
 
