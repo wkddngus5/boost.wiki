@@ -18,5 +18,5 @@
 [[images/get_auth_naver_back.png]]
 
 ## Kakao
-[[images/get_auth__kakao_back.png]]
+[[images/get_auth_kakao_back.png]]
 
